@@ -1,0 +1,82 @@
+{
+  "overall": 82,
+  "scores": {
+    "Keywords": 90,
+    "Skills": 88,
+    "Experience": 85,
+    "Sections": 85,
+    "Format": 55
+  },
+  "matched": [
+    "HTML5",
+    "CSS3",
+    "JavaScript (ES6+)",
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "REST API development and integration",
+    "Git",
+    "GitHub",
+    "Debugging",
+    "Responsive design",
+    "Authentication and authorization (JWT, RBAC, OAuth)",
+    "Reusable UI components",
+    "Backend services and REST APIs",
+    "Frontend and backend integration",
+    "Application performance improvements (general, not frontend-specific)"
+  ],
+  "missing": [
+    "Frontend optimization (only general performance work is shown, with no frontend-specific examples such as bundle size, rendering, or load time)"
+  ],
+  "extraSkills": [
+    "TypeScript",
+    "Next.js",
+    "Redux",
+    "React Native",
+    "Tailwind CSS",
+    "Bootstrap",
+    "PostgreSQL",
+    "MySQL",
+    "SQL",
+    "Oracle SQL",
+    "AWS (EC2, ECS, S3, Lambda)",
+    "Google Cloud Platform",
+    "Docker",
+    "Kubernetes",
+    "Jenkins",
+    "CI/CD pipelines",
+    "GitLab",
+    "Bitbucket",
+    "Postman",
+    "Swagger",
+    "JIRA",
+    "Agile/Scrum",
+    "Java",
+    "Spring Boot",
+    "Hibernate",
+    "Spring Data JPA",
+    "JUnit",
+    "Mockito",
+    "Maven",
+    "SonarQube"
+  ],
+  "strengths": [
+    "Covers nearly every required skill in the job description, including the full MERN stack (MongoDB, Express.js, React.js, Node.js) and REST API work.",
+    "Shows authentication and authorization in practice with JWT and role-based access control, which the role asks for directly.",
+    "About three years of full stack web work at Fourp Technology Solutions falls inside the 2 to 5 year requirement.",
+    "The responsibilities map to concrete bullets: reusable UI components, backend REST APIs, frontend-backend integration, and debugging.",
+    "Includes Git, GitHub, and Agile/Scrum experience, plus deployment and CI/CD exposure beyond the minimum requirement."
+  ],
+  "weaknesses": [
+    "Frontend optimization is not shown explicitly; the performance work is described generally and should name concrete frontend techniques and results.",
+    "Most of the project section is Java and Spring Boot backend work, which dilutes the MERN focus of this role and takes space that could show React or Node projects.",
+    "Few bullets are quantified, so the scale of applications, number of users, or performance gains cannot be judged.",
+    "Some bullets are duplicated (for example, the MongoDB, PostgreSQL, and MySQL line appears twice in the Fourp section), and the Technical Skills heading and skill lists repeat.",
+    "The layout is jumbled: the Education heading sits in the middle of the project text, and PDF extraction artifacts appear (for example, Bitbuck et, Vers ion, and split words in headings).",
+    "The TCS role (2019) is unrelated system engineering and adds length without supporting this job; consider shortening it.",
+    "The resume is long and mixes four domains (web, mobile, Java enterprise, and DevOps), so a recruiter has to dig to see the MERN profile clearly; a tighter, MERN-first summary would help."
+  ],
+  "words": 968,
+  "createdAt": "2026-11-27T13:28:39.208Z"
+}

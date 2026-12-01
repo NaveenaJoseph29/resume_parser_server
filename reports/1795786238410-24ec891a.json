@@ -1,0 +1,69 @@
+{
+  "overall": 62,
+  "scores": {
+    "Keywords": 75,
+    "Skills": 70,
+    "Experience": 55,
+    "Sections": 80,
+    "Format": 55
+  },
+  "matched": [
+    "Spring Boot",
+    "Spring Framework (Spring Data JPA, Spring Cloud)",
+    "REST APIs",
+    "Hibernate",
+    "JPA",
+    "PostgreSQL",
+    "MySQL",
+    "SQL",
+    "Git",
+    "Maven",
+    "Debugging",
+    "Microservices",
+    "Database query optimization",
+    "Performance improvement",
+    "Collaboration with team members",
+    "Java"
+  ],
+  "missing": [
+    "Core Java and OOP concepts (not stated explicitly)",
+    "Java listed in the technical skills section",
+    "Java backend work tied to a specific role (Java appears only in project entries)",
+    "Backend query optimization outside Oracle SQL (the resume's database work is mostly Oracle and MongoDB)"
+  ],
+  "extraSkills": [
+    "React.js",
+    "Next.js",
+    "Node.js",
+    "Express.js",
+    "JavaScript",
+    "TypeScript",
+    "React Native",
+    "Redux",
+    "MongoDB",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "Jenkins",
+    "JWT",
+    "OAuth",
+    "Agile/Scrum"
+  ],
+  "strengths": [
+    "The two Java projects (banking and order management) map closely to the role: Spring Boot, Hibernate, Spring Data JPA, REST APIs and PostgreSQL all appear in concrete project work.",
+    "Microservices experience with inter-module REST and asynchronous messaging is shown, which the job lists as an advantage.",
+    "Covers the tooling the job asks for: Git, Maven, debugging, and root-cause analysis of defects and performance issues.",
+    "About five years of software development experience across two employers, which is inside the 2–5 year range."
+  ],
+  "weaknesses": [
+    "Core Java and OOP concepts are not stated or demonstrated; a reviewer has to infer them from the Spring projects.",
+    "The resume reads as a MERN full stack profile first; the Java and Spring work is buried in the Projects section and is not attached to a job title or employer.",
+    "Neither Java employer role is shown; the Fourp and Tocode roles list JavaScript, React and Node work, so the Java experience has no dates or role.",
+    "Project bullets have no metrics (users, transaction volume, performance gains), which makes the claimed optimization and performance work hard to verify.",
+    "Text is duplicated and garbled: the Fourp bullets repeat, the technical skills section appears twice, and there are artifacts such as 'Bitbuck et' and 'Vers ion'.",
+    "The Education section sits between the two project entries, which makes the layout hard to scan.",
+    "Length and layout are dense, with long bullet lists and two overlapping skill blocks; trim to one skills section and lead with the Java experience."
+  ],
+  "words": 968,
+  "createdAt": "2026-11-27T13:30:38.409Z"
+}

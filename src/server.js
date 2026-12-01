@@ -1,5 +1,6 @@
 import express from "express";
 import { analyzeRouter } from "./routes/analyze.js";
+import { connectDb } from "./db/connect.js";
 
 const PORT = Number(process.env.PORT) || 3001;
 
@@ -31,6 +32,14 @@ app.use((err, req, res, next) => {
   console.error(err);
   res.status(500).json({ error: "Something went wrong on the server." });
 });
+
+// Connect to MongoDB before taking requests, so a save never runs without a connection.
+try {
+  await connectDb();
+} catch (err) {
+  console.error("Could not connect to MongoDB:", err.message);
+  process.exit(1);
+}
 
 app.listen(PORT, () => {
   console.log(`Resume parser server listening on http://localhost:${PORT}`);

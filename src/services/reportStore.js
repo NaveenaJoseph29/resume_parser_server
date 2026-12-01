@@ -1,14 +1,17 @@
-import { mkdir, writeFile } from "node:fs/promises";
-import { randomUUID } from "node:crypto";
-import path from "node:path";
+import { ResumeReport } from "../models/ResumeReport.js";
 
-// Every report is written as a JSON file in reports/ inside this server folder.
-const REPORTS_DIR = path.resolve(import.meta.dirname, "..", "..", "reports");
-
-// Returns the id of the saved report, which is also its file name without .json.
+// Saves one analysis to MongoDB and returns its id as a string.
+// Only the fields listed here are written, so anything else on the object is left out on purpose.
 export async function saveReport(report) {
-  await mkdir(REPORTS_DIR, { recursive: true });
-  const id = `${Date.now()}-${randomUUID().slice(0, 8)}`;
-  await writeFile(path.join(REPORTS_DIR, `${id}.json`), JSON.stringify(report, null, 2));
-  return id;
+  const doc = await ResumeReport.create({
+    overall: report.overall,
+    scores: report.scores,
+    matched: report.matched,
+    missing: report.missing,
+    extraSkills: report.extraSkills,
+    strengths: report.strengths,
+    weaknesses: report.weaknesses,
+    words: report.words,
+  });
+  return doc.id;
 }

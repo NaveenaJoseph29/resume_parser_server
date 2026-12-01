@@ -1,0 +1,76 @@
+{
+  "overall": 80,
+  "scores": {
+    "Keywords": 90,
+    "Skills": 85,
+    "Experience": 85,
+    "Sections": 80,
+    "Format": 55
+  },
+  "matched": [
+    "HTML5",
+    "CSS3",
+    "JavaScript (ES6+)",
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "RESTful API development and integration",
+    "Git",
+    "GitHub",
+    "Debugging",
+    "Responsive design",
+    "Authentication",
+    "Authorization (role-based access control)",
+    "Reusable UI components",
+    "Backend services and REST APIs",
+    "Integrating frontend with backend APIs",
+    "Troubleshooting and defect resolution"
+  ],
+  "missing": [
+    "Frontend optimization (for example bundle size, lazy loading, rendering performance)",
+    "Specific performance optimization work; the resume only says it 'supported' performance improvements"
+  ],
+  "extraSkills": [
+    "Next.js",
+    "TypeScript",
+    "Redux",
+    "React Native",
+    "PostgreSQL",
+    "MySQL",
+    "AWS (EC2, ECS, S3, Lambda)",
+    "Google Cloud Platform",
+    "Docker",
+    "Kubernetes",
+    "Jenkins",
+    "CI/CD",
+    "JWT",
+    "OAuth",
+    "Java",
+    "Spring Boot",
+    "Hibernate",
+    "Microservices",
+    "Agile/Scrum",
+    "Postman",
+    "Swagger",
+    "JIRA"
+  ],
+  "strengths": [
+    "Covers almost every required MERN skill, including React, Node, Express, MongoDB, REST APIs, JWT and RBAC.",
+    "Has about three years of MERN-focused work at Fourp Technology Solutions, which sits within the 2–5 year range.",
+    "Shows full-stack integration work: connecting React components to backend APIs, CRUD operations and form validation.",
+    "Goes beyond the requirements with cloud, Docker, CI/CD and TypeScript experience, which are useful for a scalable-application role.",
+    "Mentions debugging, root cause analysis and production support, which matches the troubleshooting responsibilities."
+  ],
+  "weaknesses": [
+    "Frontend optimization is not shown concretely; add measurable performance work such as load-time or bundle-size improvements.",
+    "The Fourp bullets are duplicated: the MongoDB, PostgreSQL and MySQL bullet appears twice.",
+    "Text extraction artifacts make the layout hard to read: stray spacing in headings, split words ('Vers ion', 'Bitbuck et', 'SO FTWARE', 'ASSIS TANT') and a run-on wall of text.",
+    "The Education section sits in the middle of the Projects section, and one Java project appears under the wrong heading.",
+    "The skills list is repeated in two places, which wastes space.",
+    "Most projects are Java and Spring Boot rather than MERN, so MERN project examples in the Projects section would help more.",
+    "Total experience is about four years across all roles, and only about three of them are MERN-relevant, so the summary should say so explicitly."
+  ],
+  "words": 968,
+  "createdAt": "2026-11-27T13:28:42.547Z"
+}
