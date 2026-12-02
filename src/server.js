@@ -1,6 +1,7 @@
 import express from "express";
 import { analyzeRouter } from "./routes/analyze.js";
 import { connectDb } from "./db/connect.js";
+import { reportsRouter } from "./routes/reports.js";
 
 const PORT = Number(process.env.PORT) || 3001;
 
@@ -20,6 +21,7 @@ app.get("/api/health", (req, res) => {
 });
 
 app.use("/api", analyzeRouter);
+app.use("/api", reportsRouter);
 
 // Express 4 does not catch errors from async handlers, so anything that reaches here is a bug or a bad body.
 app.use((err, req, res, next) => {
