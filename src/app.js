@@ -6,6 +6,10 @@ import { reportsRouter } from "./routes/reports.js";
 // api/index.js hands this same app to Vercel. Neither one needs a second copy of the routes.
 export const app = express();
 
+// Some hosts load this file directly and look for a default export.
+// The named export is still what server.js and api/index.js import.
+export default app;
+
 // Accept JSON bodies. The limit is generous enough for a long resume and job description.
 app.use(express.json({ limit: "1mb" }));
 
